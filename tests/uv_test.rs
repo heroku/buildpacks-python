@@ -435,6 +435,7 @@ fn uv_lockfile_out_of_sync() {
                 Running 'uv sync --locked --no-default-groups'
                 Resolved 2 packages in .+s
                 error: The lockfile at `uv.lock` needs to be updated, but `--locked` was provided.
+                  cause: Requirements for `uv-lockfile-out-of-sync==0.0.0` differ; added: typing-extensions
 
                 hint: To update the lockfile, run `uv lock`.
 
