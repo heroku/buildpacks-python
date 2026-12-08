@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- The Python 3.15 version alias now resolves to Python 3.15.3. ([#670](https://github.com/heroku/buildpacks-python/pull/670))
+- The Python 3.14 version alias now resolves to Python 3.14.11. ([#670](https://github.com/heroku/buildpacks-python/pull/670))
+
 ## [7.1.1] - 2026-12-01
 
 ### Changed
