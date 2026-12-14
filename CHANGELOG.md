@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Updated pip from 26.3 to 26.3.1. ([#672](https://github.com/heroku/buildpacks-python/pull/672))
+- Updated Poetry from 2.5.2 to 2.5.3. ([#672](https://github.com/heroku/buildpacks-python/pull/672))
+- Updated uv from 0.13.11 to 0.13.15. ([#672](https://github.com/heroku/buildpacks-python/pull/672))
+
 ## [7.1.2] - 2026-12-08
 
 ### Changed
