@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [7.1.3] - 2026-12-14
+
 ### Changed
 
 - Updated pip from 26.3 to 26.3.1. ([#672](https://github.com/heroku/buildpacks-python/pull/672))
@@ -817,7 +819,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial implementation. ([#3](https://github.com/heroku/buildpacks-python/pull/3))
 
-[unreleased]: https://github.com/heroku/buildpacks-python/compare/v7.1.2...HEAD
+[unreleased]: https://github.com/heroku/buildpacks-python/compare/v7.1.3...HEAD
+[7.1.3]: https://github.com/heroku/buildpacks-python/compare/v7.1.2...v7.1.3
 [7.1.2]: https://github.com/heroku/buildpacks-python/compare/v7.1.1...v7.1.2
 [7.1.1]: https://github.com/heroku/buildpacks-python/compare/v7.1.0...v7.1.1
 [7.1.0]: https://github.com/heroku/buildpacks-python/compare/v7.0.0...v7.1.0
